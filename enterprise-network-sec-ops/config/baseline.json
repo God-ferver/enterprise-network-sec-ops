@@ -1,0 +1,15 @@
+{
+  "high_risk_ports": [21, 23, 80, 443, 3389, 3306, 6379, 8080],
+  "insecure_protocols": ["telnet", "ftp", "http", "snmpv1", "snmpv2c"],
+  "password_policy": {
+    "min_length": 8,
+    "require_cipher": true,
+    "cipher_service": "aes"
+  },
+  "acl_required_patterns": ["rule.*deny.*22", "rule.*permit.*ospf"],
+  "ntp_required": true,
+  "logging_required": true,
+  "cpu_threshold": 80,
+  "memory_threshold": 80,
+  "temperature_threshold": 60
+}
